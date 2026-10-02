@@ -172,26 +172,6 @@ Answers security questions about threats.
 | Visualization | Plotly |
 | Data Processing | Pandas, NumPy |
 
-## 📈 Resume Bullet Points
-
-- **Built AI-driven security log analysis system** to detect and classify anomalous patterns across multiple threat categories
-- **Designed Flask REST API backend** with pattern-based anomaly detection achieving real-time threat scoring
-- **Integrated Google Generative AI (Gemini)** for automated incident report generation and expert security guidance
-- **Developed Streamlit frontend** with interactive visualizations and AI-powered security chatbot
-- **Implemented full-stack architecture** connecting data ingestion → analysis → visualization → AI explanation
-
-## 🚀 Future Enhancements
-
-- [ ] Real-time log streaming from SIEM tools
-- [ ] Machine learning-based anomaly detection (Isolation Forest, Autoencoders)
-- [ ] Database integration for log persistence
-- [ ] Multi-user dashboard with role-based access control
-- [ ] Automated alert notifications (email, Slack)
-- [ ] Integration with security tools (Splunk, Datadog, ELK)
-- [ ] Docker containerization & Kubernetes deployment
-- [ ] Advanced threat intelligence correlation
-- [ ] MITRE ATT&CK framework mapping
-
 ## 📄 License
 
 MIT License - Free for educational and commercial use
